@@ -21,6 +21,7 @@ R_init_Rpoppler(DllInfo *dll)
 {
     R_registerRoutines(dll, NULL, callMethods, NULL, NULL);
     R_useDynamicSymbols(dll, FALSE);
+    R_forceSymbols(dll, TRUE);
 #if !GLIB_CHECK_VERSION(2, 36, 0)
     g_type_init();
 #endif
